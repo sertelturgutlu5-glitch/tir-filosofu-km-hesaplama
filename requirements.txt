@@ -1,0 +1,19 @@
+# TIR Filosu KM Hesaplama Sistemi - Bağımlılıklar
+
+# Core Data Processing
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Routing & Mapping
+requests>=2.26.0
+geopy>=2.2.0
+
+# String Matching & Processing
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.12.0
+
+# Logging & Configuration
+tqdm>=4.62.0
+
+# JSON/YAML processing
+pyyaml>=5.4.0
